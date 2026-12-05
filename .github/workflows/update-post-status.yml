@@ -1,0 +1,79 @@
+name: Update post status
+
+# Publishes or unpublishes a post without touching its content.
+# 'draft' hides the post from the public site (index, search and sitemap
+# only ever contain published posts).
+
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: 'Post id (slug)'
+        required: true
+        type: string
+      status:
+        description: 'New status'
+        required: true
+        type: choice
+        options:
+          - published
+          - draft
+
+permissions:
+  contents: write
+
+concurrency:
+  group: content-write
+  cancel-in-progress: false
+
+jobs:
+  status:
+    name: Change post status and rebuild indexes
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout content repository
+        uses: actions/checkout@v4
+
+      - name: Guard - only allowed admins may change status
+        env:
+          ACTOR: ${{ github.actor }}
+        run: node .github/scripts/guard.js
+
+      - name: Change status
+        env:
+          POST_ID: ${{ inputs.id }}
+          POST_STATUS: ${{ inputs.status }}
+        run: |
+          set -euo pipefail
+          if [[ ! "$POST_ID" =~ ^[a-z0-9]+(-[a-z0-9]+)*$ ]]; then
+            echo "::error::Invalid post id '$POST_ID'."
+            exit 1
+          fi
+          if [[ "$POST_STATUS" != "published" && "$POST_STATUS" != "draft" ]]; then
+            echo "::error::Status must be 'published' or 'draft'."
+            exit 1
+          fi
+          export POST_ID POST_STATUS
+          node <<'NODE'
+          const fs = require('fs');
+          const id = process.env.POST_ID;
+          const status = process.env.POST_STATUS === 'published' ? 'published' : 'draft';
+          const file = `posts/${id}.json`;
+          if (!fs.existsSync(file)) {
+            console.error(`::error::Post not found: ${id}`);
+            process.exit(1);
+          }
+          const post = JSON.parse(fs.readFileSync(file, 'utf8'));
+          post.status = status;
+          post.updatedAt = new Date().toISOString();
+          fs.writeFileSync(file, JSON.stringify(post, null, 2) + '\n');
+          console.log(`${id} -> ${status}`);
+          NODE
+
+      - name: Rebuild index, search index and sitemap
+        uses: ./.github/actions/rebuild-index
+
+      - name: Commit and push
+        run: |
+          bash .github/scripts/commit.sh "content: set post (run ${{ github.run_id }})" posts index.json search-index.json sitemap.xml

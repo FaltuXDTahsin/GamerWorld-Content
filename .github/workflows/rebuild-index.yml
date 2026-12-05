@@ -1,0 +1,44 @@
+name: Rebuild content indexes
+
+# Regenerates index.json, search-index.json and sitemap.xml from posts/.
+# Runs automatically when post files, categories or the site config change
+# via direct commits (manual GitHub edits), and on demand from the admin
+# dashboard (after a direct Contents API commit of a very large post).
+#
+# Note: commits made by workflows use GITHUB_TOKEN, so they intentionally do
+# NOT re-trigger this workflow (GitHub blocks GITHUB_TOKEN event chains) -
+# every content workflow rebuilds the indexes inline before committing.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'posts/**'
+      - 'categories.json'
+      - 'site.config.json'
+      - 'images/manifest.json'
+      - '.github/scripts/rebuild.js'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: content-rebuild
+  cancel-in-progress: true
+
+jobs:
+  rebuild:
+    name: Regenerate index, search index and sitemap
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout content repository
+        uses: actions/checkout@v4
+
+      - name: Rebuild indexes
+        uses: ./.github/actions/rebuild-index
+
+      - name: Commit generated files
+        run: |
+          bash .github/scripts/commit.sh "chore: rebuild content indexes (run ${{ github.run_id }})" index.json search-index.json sitemap.xml

@@ -1,0 +1,56 @@
+name: Update post
+
+# Updates an existing post file in posts/, regenerates the indexes and pushes.
+# The post id cannot be changed; fields absent from the payload are preserved.
+
+on:
+  workflow_dispatch:
+    inputs:
+      payload:
+        description: 'JSON post payload (must contain the existing id). Max ~60k characters.'
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: content-write
+  cancel-in-progress: false
+
+jobs:
+  update:
+    name: Validate, update and publish post
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout content repository
+        uses: actions/checkout@v4
+
+      - name: Guard - only allowed admins may edit content
+        env:
+          ACTOR: ${{ github.actor }}
+        run: node .github/scripts/guard.js
+
+      - name: Validate payload and update post file
+        env:
+          PAYLOAD: ${{ inputs.payload }}
+          ACTOR: ${{ github.actor }}
+        run: node .github/scripts/write-post.js update
+
+      - name: Rebuild index, search index and sitemap
+        uses: ./.github/actions/rebuild-index
+
+      - name: Commit and push
+        run: |
+          bash .github/scripts/commit.sh "content: update post (run ${{ github.run_id }})" posts index.json search-index.json sitemap.xml
+
+      - name: Summary
+        if: always()
+        run: |
+          {
+            echo "### Update post"
+            echo "- Actor: \`${{ github.actor }}\`"
+            echo "- Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+            echo "- The public site picks up the change within GitHub Pages' ~10-minute cache window."
+          } >> "$GITHUB_STEP_SUMMARY"

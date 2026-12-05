@@ -1,0 +1,86 @@
+name: Upload image
+
+# Registers an image that already exists in images/ of this repository:
+#   1. The admin dashboard commits the binary directly via the GitHub
+#      Contents API (no Base64 workflow inputs - they cap out at 65,535
+#      characters and are unusable for real photos).
+#   2. This workflow then validates the file (magic bytes, size, name,
+#      traversal) and records it in images/manifest.json.
+# It can also be run manually after dropping a file into images/ in the
+# GitHub web UI.
+
+on:
+  workflow_dispatch:
+    inputs:
+      filename:
+        description: 'File name inside images/, e.g. my-screenshot.jpg'
+        required: true
+        type: string
+      alt:
+        description: 'Short alt text for accessibility (optional)'
+        required: false
+        type: string
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: content-write
+  cancel-in-progress: false
+
+jobs:
+  register:
+    name: Validate image and update manifest
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout content repository
+        uses: actions/checkout@v4
+
+      - name: Guard - only allowed admins may upload images
+        env:
+          ACTOR: ${{ github.actor }}
+        run: node .github/scripts/guard.js
+
+      - name: Validate image file
+        env:
+          FILENAME: ${{ inputs.filename }}
+        run: |
+          # Accept both "pic.jpg" and "images/pic.jpg" as input.
+          FILENAME="${FILENAME#images/}"
+          node .github/scripts/validate-image.js "images/$FILENAME"
+
+      - name: Update image manifest
+        env:
+          IMAGE_ALT: ${{ inputs.alt }}
+          IMAGE_ADDED_BY: ${{ github.actor }}
+        run: |
+          set -euo pipefail
+          export IMAGE_ALT
+          node <<'NODE'
+          const fs = require('fs');
+          const file = 'images/manifest.json';
+          let manifest = { version: 2, images: [] };
+          try {
+            const parsed = JSON.parse(fs.readFileSync(file, 'utf8'));
+            if (parsed && Array.isArray(parsed.images)) manifest = { version: 2, images: parsed.images };
+          } catch (e) {
+            console.warn('::warning::manifest unreadable, recreating: ' + e.message);
+          }
+          const item = {
+            path: process.env.IMAGE_PATH,
+            mime: process.env.IMAGE_MIME,
+            bytes: parseInt(process.env.IMAGE_BYTES, 10) || 0,
+            alt: String(process.env.IMAGE_ALT || '').slice(0, 200),
+            addedBy: process.env.IMAGE_ADDED_BY || '',
+            addedAt: new Date().toISOString(),
+          };
+          manifest.images = [item, ...manifest.images.filter((x) => x.path !== item.path)].slice(0, 1000);
+          fs.writeFileSync(file, JSON.stringify(manifest, null, 2) + '\n');
+          console.log('Manifest updated: ' + item.path + ' (' + manifest.images.length + ' images total)');
+          NODE
+
+      - name: Commit and push
+        run: |
+          bash .github/scripts/commit.sh "media: register image (run ${{ github.run_id }})" images/manifest.json

@@ -1,0 +1,71 @@
+name: Delete post
+
+# Permanently removes a post file and regenerates the indexes.
+# The thumbnail image is kept (other posts may reuse it); delete it
+# manually from images/ if it is no longer needed.
+
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: 'Post id (slug) to delete, e.g. my-first-post'
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: content-write
+  cancel-in-progress: false
+
+jobs:
+  delete:
+    name: Delete post and rebuild indexes
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout content repository
+        uses: actions/checkout@v4
+
+      - name: Guard - only allowed admins may delete content
+        env:
+          ACTOR: ${{ github.actor }}
+        run: node .github/scripts/guard.js
+
+      - name: Delete post file
+        env:
+          POST_ID: ${{ inputs.id }}
+        run: |
+          set -euo pipefail
+          # Strict slug check - never trust dispatch input in shell paths.
+          if [[ ! "$POST_ID" =~ ^[a-z0-9]+(-[a-z0-9]+)*$ ]]; then
+            echo "::error::Invalid post id '$POST_ID' (lowercase letters, numbers, dashes only)."
+            exit 1
+          fi
+          FILE="posts/${POST_ID}.json"
+          if [[ ! -f "$FILE" ]]; then
+            echo "::error::Post not found: $POST_ID"
+            exit 1
+          fi
+          rm "$FILE"
+          echo "Deleted $FILE"
+
+      - name: Rebuild index, search index and sitemap
+        uses: ./.github/actions/rebuild-index
+
+      - name: Commit and push
+        run: |
+          bash .github/scripts/commit.sh "content: delete post (run ${{ github.run_id }})" posts index.json search-index.json sitemap.xml
+
+      - name: Summary
+        if: always()
+        env:
+          DELETED_ID: ${{ inputs.id }}
+        run: |
+          {
+            echo "### Delete post"
+            echo "- Actor: \`${{ github.actor }}\`"
+            echo "- Post id: \`${DELETED_ID}\`"
+            echo "- Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          } >> "$GITHUB_STEP_SUMMARY"
