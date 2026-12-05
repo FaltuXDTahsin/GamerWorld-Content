@@ -1,0 +1,69 @@
+{
+  "version": 2,
+  "images": [
+    {
+      "path": "images/draft-blood-strike-map-callouts-cheatsheet.svg",
+      "mime": "image/svg+xml",
+      "bytes": 1233,
+      "alt": "Thumbnail for Blood Strike: Map Callouts Cheatsheet (Work in Progress)",
+      "addedBy": "seed",
+      "addedAt": "2026-12-05T05:04:44.000Z"
+    },
+    {
+      "path": "images/how-to-follow-gaming-news-without-the-noise.svg",
+      "mime": "image/svg+xml",
+      "bytes": 1216,
+      "alt": "Thumbnail for How to Follow Gaming News Without the Noise",
+      "addedBy": "seed",
+      "addedAt": "2026-12-05T05:04:44.000Z"
+    },
+    {
+      "path": "images/five-mods-that-refresh-your-minecraft-world.svg",
+      "mime": "image/svg+xml",
+      "bytes": 1211,
+      "alt": "Thumbnail for Five Mods That Make Minecraft Feel New Again",
+      "addedBy": "seed",
+      "addedAt": "2026-12-05T05:04:44.000Z"
+    },
+    {
+      "path": "images/how-to-install-minecraft-mods-safely.svg",
+      "mime": "image/svg+xml",
+      "bytes": 1200,
+      "alt": "Thumbnail for How to Install Minecraft Mods Safely",
+      "addedBy": "seed",
+      "addedAt": "2026-12-05T05:04:44.000Z"
+    },
+    {
+      "path": "images/gta-6-the-confirmed-facts-so-far.svg",
+      "mime": "image/svg+xml",
+      "bytes": 1190,
+      "alt": "Thumbnail for GTA 6: The Confirmed Facts So Far",
+      "addedBy": "seed",
+      "addedAt": "2026-12-05T05:04:44.000Z"
+    },
+    {
+      "path": "images/blood-strike-loadout-basics-for-new-operators.svg",
+      "mime": "image/svg+xml",
+      "bytes": 1223,
+      "alt": "Thumbnail for Blood Strike: Loadout Basics for New Operators",
+      "addedBy": "seed",
+      "addedAt": "2026-12-05T05:04:44.000Z"
+    },
+    {
+      "path": "images/beginners-guide-to-redstone-circuits.svg",
+      "mime": "image/svg+xml",
+      "bytes": 1216,
+      "alt": "Thumbnail for A Beginner's Guide to Redstone Circuits",
+      "addedBy": "seed",
+      "addedAt": "2026-12-05T05:04:44.000Z"
+    },
+    {
+      "path": "images/10-minecraft-survival-tips-for-new-players.svg",
+      "mime": "image/svg+xml",
+      "bytes": 1212,
+      "alt": "Thumbnail for 10 Minecraft Survival Tips for New Players",
+      "addedBy": "seed",
+      "addedAt": "2026-12-05T05:04:44.000Z"
+    }
+  ]
+}

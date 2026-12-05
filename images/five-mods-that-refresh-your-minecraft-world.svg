@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Five Mods That Make Minecraft Feel New Again">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.2" cy="0.1" r="0.9">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g)"/>
+  <rect width="800" height="450" fill="url(#glow)"/>
+  <circle cx="700" cy="80" r="130" fill="#ffffff" opacity="0.08"/>
+  <circle cx="90" cy="390" r="90" fill="#0f172a" opacity="0.18"/>
+  <text x="60" y="120" font-family="Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="6" fill="#ffffff" opacity="0.85">MODS</text>
+  <text x="60" y="300" font-family="Arial, sans-serif" font-size="58" font-weight="800" fill="#ffffff">FIVE MODS THAT MAKE MINECRAFT FEEL NEW AGAIN</text>
+  <text x="60" y="400" font-family="Arial, sans-serif" font-size="28" font-weight="600" fill="#ffffff" opacity="0.8">GamerWorld</text>
+</svg>
