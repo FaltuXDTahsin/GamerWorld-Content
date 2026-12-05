@@ -1,0 +1,17 @@
+name: Rebuild content indexes
+description: >
+  Composite action that regenerates index.json, search-index.json and
+  sitemap.xml from posts/*.json using .github/scripts/rebuild.js.
+inputs:
+  site-url:
+    description: 'Override the public site URL used in sitemap.xml'
+    required: false
+    default: ''
+runs:
+  using: composite
+  steps:
+    - name: Run rebuild script
+      shell: bash
+      env:
+        SITE_URL: ${{ inputs.site-url }}
+      run: node .github/scripts/rebuild.js
