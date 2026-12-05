@@ -1,0 +1,28 @@
+{
+  "id": "how-to-install-minecraft-mods-safely",
+  "title": "How to Install Minecraft Mods Safely",
+  "excerpt": "A step-by-step walkthrough for installing Minecraft mods with Fabric or Forge - including the backup habit that saves your worlds.",
+  "content": "<p>Mods are the best reason to play Minecraft on PC. They are also the place where one careless download can cost you an evening - or worse, your worlds. This guide installs a mod the safe way, step by step, using Fabric or Forge and the two reputable download sources.</p>\n<h2>Step 0: back up your worlds</h2>\n<p>Before touching anything, copy your <code>.minecraft/saves</code> folder somewhere safe. Mods occasionally corrupt worlds, and this one folder copy is the difference between annoyance and tragedy.</p>\n<h2>Step 1: match versions exactly</h2>\n<p>Every mod is built for a specific Minecraft version and loader. Note both: for example \"1.21.1, Fabric\". A mod for the wrong version will not load, and one for the wrong loader can crash the game.</p>\n<h2>Step 2: install the loader</h2>\n<p>Download the Fabric installer or the Forge installer from their official sites, run it, and select your target Minecraft version. Both create a new profile in the vanilla launcher - your unmodded game stays untouched.</p>\n<h2>Step 3: download mods from official sources only</h2>\n<p>Use <strong>CurseForge</strong> or <strong>Modrinth</strong>. Both scan uploads and show the exact versions a file supports. Avoid random \"free mods\" sites and links in comments or Discord DMs - that is where malware actually lives. Also install the loader's required library when a mod lists one.</p>\n<h2>Step 4: drop files into the mods folder</h2>\n<p>Put the downloaded <code>.jar</code> files into <code>.minecraft/mods</code> (create the folder if it does not exist). Launch the game with the modded profile. If it crashes, read the crash log's first \"Caused by\" line - it almost always names the guilty mod.</p>\n<h2>Step 5: add mods gradually</h2>\n<p>Install five or fewer at a time and launch between batches. When something breaks, you know which batch caused it. Performance mods like Sodium (Fabric) are a good first install and rarely conflict.</p>\n<h2>Update discipline</h2>\n<p>When Minecraft updates, wait for your loader and key mods to catch up before migrating. Keeping a separate, frozen install for older modpacks is a completely legitimate strategy.</p>\n<p>That is the whole process: back up, match versions, official sources, gradual installs. Once you are comfortable, browse the site's <a href=\"./category.html?cat=mods\">Mods</a> category for recommendations worth trying first.</p>",
+  "category": "tutorials",
+  "tags": [
+    "minecraft",
+    "mods",
+    "tutorial"
+  ],
+  "thumbnail": "images/how-to-install-minecraft-mods-safely.svg",
+  "status": "published",
+  "featured": false,
+  "seo": {
+    "title": "How to Install Minecraft Mods Safely - GamerWorld",
+    "description": "A step-by-step walkthrough for installing Minecraft mods with Fabric or Forge - including the backup habit that saves your worlds.",
+    "keywords": [
+      "minecraft",
+      "mods",
+      "tutorial",
+      "gamerworld"
+    ]
+  },
+  "author": "GamerWorld Team",
+  "publishedAt": "2026-11-14T08:45:00.000Z",
+  "updatedAt": "2026-11-14T08:45:00.000Z"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "draft-blood-strike-map-callouts-cheatsheet",
+  "title": "Blood Strike: Map Callouts Cheatsheet (Work in Progress)",
+  "excerpt": "A draft cheatsheet of common callouts for squad comms. Still being tested in matches - publish only once every area name is verified.",
+  "content": "<p><strong>Draft note:</strong> this cheatsheet is being tested with the squad before publication. Callout names below follow the community's most common usage; verify each one in-game before sharing.</p>\n<h2>Why callouts matter</h2>\n<p>Two-second callouts win squad fights. \"Two pushing from the long corridor near the crane\" gives your team positions, timing and a plan without needing a screenshot.</p>\n<h2>Structure of a good callout</h2>\n<ul>\n<li>Count first: how many enemies.</li>\n<li>Place second: the nearest shared landmark.</li>\n<li>State third: what they are doing (rotating, holding angle, looting).</li>\n</ul>\n<h2>Cheatsheet skeleton (being verified)</h2>\n<ul>\n<li><strong>Center</strong> - the central building cluster; the rooftop is \"heaven\".</li>\n<li><strong>Docks</strong> - water-side warehouses; the stacked containers are \"boxes\".</li>\n<li><strong>Hilltop</strong> - the elevated compound; the radio mast is \"antenna\".</li>\n</ul>\n<p>To be completed after playtesting: exact landmark names per map, screen-region references for each, and a printable one-pager for squad nights.</p>",
+  "category": "blood-strike",
+  "tags": [
+    "blood-strike",
+    "maps"
+  ],
+  "thumbnail": "images/draft-blood-strike-map-callouts-cheatsheet.svg",
+  "status": "draft",
+  "featured": false,
+  "seo": {
+    "title": "Blood Strike: Map Callouts Cheatsheet (Work in Progress) - GamerWorld",
+    "description": "A draft cheatsheet of common callouts for squad comms. Still being tested in matches - publish only once every area name is verified.",
+    "keywords": [
+      "blood-strike",
+      "maps",
+      "gamerworld"
+    ]
+  },
+  "author": "GamerWorld Team",
+  "publishedAt": "2026-12-04T18:00:00.000Z",
+  "updatedAt": "2026-12-04T18:00:00.000Z"
+}

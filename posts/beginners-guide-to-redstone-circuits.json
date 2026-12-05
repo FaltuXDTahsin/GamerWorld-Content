@@ -1,0 +1,28 @@
+{
+  "id": "beginners-guide-to-redstone-circuits",
+  "title": "A Beginner's Guide to Redstone Circuits",
+  "excerpt": "Redstone looks like circuit engineering but starts with three simple components. Learn power, transmission and logic - then build your first automatic door.",
+  "content": "<p>Redstone is Minecraft's wiring system, and it frightens new players far more than it should. Almost every useful contraption is built from the same three ideas: power, transmission and logic. This guide walks through them in order and ends with a door you can actually build tonight.</p>\n<h2>Power: where redstone energy starts</h2>\n<p>Every circuit needs a source. Levers, buttons, pressure plates and daylight sensors all emit power. A redstone torch is the workhorse: it powers the block it sits on and anything adjacent, and it inverts signals - which makes it the backbone of simple logic gates.</p>\n<h2>Transmission: dust, torches and repeaters</h2>\n<p>Redstone dust carries a signal for 15 blocks before it fades. If you need distance, a repeater refreshes the signal to full strength and adds a small delay you can tune. Comparators read and compare signals - useful later, skippable on day one.</p>\n<h2>Logic: three gates cover 90% of builds</h2>\n<ul>\n<li><strong>NOT gate</strong> - a redstone torch on the side of a block inverts the input.</li>\n<li><strong>OR gate</strong> - two dust lines merged into one; either input powers the output.</li>\n<li><strong>AND gate</strong> - two torches feeding one line; output is on only when both inputs are off (inverted, then inverted back).</li>\n</ul>\n<h2>Project: a lamp that turns on at night</h2>\n<p>Place a daylight sensor, run dust from it to a block with a redstone torch on the side, and put a redstone lamp on top of the torch's block. During the day the sensor powers the block, the torch turns off and the lamp stays dark; at night the sensor powers down, the torch flips on and your lamp lights up. That inversion trick is the single most reused pattern in redstone.</p>\n<h2>What to build next</h2>\n<p>Automatic doors (sticky pistons + pressure plates), item sorters (hoppers + comparators) and hidden stairs all follow from these basics. When you are comfortable, the community wiki's redstone pages go far deeper than any single guide.</p>\n<p>Redstone rewards small projects. Build the lamp, then break it, then rebuild it from memory - that is the moment the concepts click.</p>",
+  "category": "minecraft",
+  "tags": [
+    "minecraft",
+    "redstone",
+    "guide"
+  ],
+  "thumbnail": "images/beginners-guide-to-redstone-circuits.svg",
+  "status": "published",
+  "featured": false,
+  "seo": {
+    "title": "A Beginner's Guide to Redstone Circuits - GamerWorld",
+    "description": "Redstone looks like circuit engineering but starts with three simple components. Learn power, transmission and logic - then build your first automatic door.",
+    "keywords": [
+      "minecraft",
+      "redstone",
+      "guide",
+      "gamerworld"
+    ]
+  },
+  "author": "GamerWorld Team",
+  "publishedAt": "2026-11-24T09:30:00.000Z",
+  "updatedAt": "2026-11-24T09:30:00.000Z"
+}

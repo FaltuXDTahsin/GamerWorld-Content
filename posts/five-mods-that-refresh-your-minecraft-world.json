@@ -1,0 +1,28 @@
+{
+  "id": "five-mods-that-refresh-your-minecraft-world",
+  "title": "Five Mods That Make Minecraft Feel New Again",
+  "excerpt": "Returning to Minecraft after a break? These five well-established mods - from performance boosters to full automation - make the game feel fresh without changing its soul.",
+  "content": "<p>Every player hits the Minecraft wall: the world feels samey, the FPS dips, the motivation dips with it. The right mods fix that without turning the game into something else. These five are long-established, widely used and beginner-friendly - a safe first kit for a modded restart.</p>\n<h2>1. Sodium (performance)</h2>\n<p>A rendering optimization mod for Fabric that dramatically improves frame rates without changing how the game looks. If you only install one mod, make it this one. Pair it with Lithium for simulation speed.</p>\n<h2>2. Iris (shaders)</h2>\n<p>Iris runs shader packs on Fabric with minimal performance overhead and stays compatible with Sodium. Adding a modest shader pack transforms sunsets, water and shadows - the cheapest visual upgrade in modded Minecraft.</p>\n<h2>3. JourneyMap (navigation)</h2>\n<p>A live minimap and full-screen map with waypoints. It solves the classic \"where is my base\" problem and quietly makes exploration twice as pleasant. Available on both CurseForge and Modrinth.</p>\n<h2>4. Just Enough Items / EMI (recipes)</h2>\n<p>A recipe viewer: see every crafting recipe and how items connect. It removes the constant tab-switching to wikis and makes modded progression systems understandable at a glance.</p>\n<h2>5. Create (automation)</h2>\n<p>A mechanical engineering mod built around rotating shafts, gears and contraptions. It turns factories into machines you design, not menus you click. Its tutorials are excellent, and building your first kinetic line is genuinely satisfying.</p>\n<h2>Installation reminder</h2>\n<p>All of these install the safe way described in our <a href=\"./post.html?id=how-to-install-minecraft-mods-safely\">mod installation guide</a>: match versions, use CurseForge or Modrinth, back up first, add a few at a time.</p>\n<p>Start with performance, add navigation, then let Create eat your weekend. That is a healthy modded arc.</p>",
+  "category": "mods",
+  "tags": [
+    "minecraft",
+    "mods",
+    "showcase"
+  ],
+  "thumbnail": "images/five-mods-that-refresh-your-minecraft-world.svg",
+  "status": "published",
+  "featured": false,
+  "seo": {
+    "title": "Five Mods That Make Minecraft Feel New Again - GamerWorld",
+    "description": "Returning to Minecraft after a break? These five well-established mods - from performance boosters to full automation - make the game feel fresh without chang",
+    "keywords": [
+      "minecraft",
+      "mods",
+      "showcase",
+      "gamerworld"
+    ]
+  },
+  "author": "GamerWorld Team",
+  "publishedAt": "2026-11-08T16:20:00.000Z",
+  "updatedAt": "2026-11-08T16:20:00.000Z"
+}
