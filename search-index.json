@@ -1,0 +1,111 @@
+{
+  "version": 2,
+  "generatedAt": "2026-12-05T05:04:44.601Z",
+  "entries": [
+    {
+      "id": "10-minecraft-survival-tips-for-new-players",
+      "title": "10 Minecraft Survival Tips for New Players",
+      "excerpt": "Starting your first Minecraft world? These ten habits will keep you alive past the first night and set up your early game properly.",
+      "category": "minecraft",
+      "categoryName": "Minecraft",
+      "tags": [
+        "minecraft",
+        "survival",
+        "beginner"
+      ],
+      "thumbnail": "images/10-minecraft-survival-tips-for-new-players.svg",
+      "publishedAt": "2026-12-01T10:00:00.000Z",
+      "text": "Your first night in Minecraft goes wrong for everyone. Creepers, hunger and an unfinished shelter are a classic combination. The good news: a handful of habits prevent almost every early-game disaster. Here are the ten tips experienced players wish they had known sooner. 1. Punch wood, then make tools immediately Collect about 16 logs before doing anything else. A crafting table, wooden pickaxe, axe and sword in the first ten minutes put every other goal within reach. 2. Mine in a staircase, never straight down Digging a vertical shaft under your feet is the fastest way to meet lava or a cave full of mobs. Staircase mining keeps you in control and still reaches diamonds depth efficiently. 3. Build your first shelter before sunset A dirt hut with a door, a torch and a roof counts. The goal is simply to be enclosed when night falls - you can make it beautiful later. 4. Carry food at all times Hunger drains sprinting, mining and combat performance. Bread, cooked porkchops or baked potatoes are cheap and keep your health bar regenerating. 5. Light everything Torches are the cheapest mob-proofing in the game. Light your base interior, the surrounding area and your mines as you dig - hostile mobs spawn in darkness. 6. Learn the Y-levels Coal sits high, iron is everywhere, and diamonds are deepest. Knowing the rough depth ranges turns aimless digging into a targeted operation. 7. Never dig into unfamiliar sounds If you hear zombie groans or spider hisses behind a wall, mine around it or seal it off. Cave ambience is beautiful; surprise mob packs are not. 8. Keep a bed in your inventory Sleeping resets your spawn point. A bed placed at your base means an accidental death is a setback, not the end of your progress. 9. Use shields in combat A shield blocks skeletons' arrows and most melee hits. Right-click (or the platform equivalent) raises it - it turns dangerous fights into routine ones. 10. Back up your world Copy your save folder before big projects or risky experiments. Ten seconds of copying prevents the most painful sentence in gaming: \"I lost my world.\" Master these and the early game stops being scary. Once your base is secure, check the Mods category for ways to make the mid-game even better."
+    },
+    {
+      "id": "blood-strike-loadout-basics-for-new-operators",
+      "title": "Blood Strike: Loadout Basics for New Operators",
+      "excerpt": "Winning more fights in Blood Strike is less about raw aim and more about a loadout that matches how you actually play. Start with these fundamentals.",
+      "category": "blood-strike",
+      "categoryName": "Blood Strike",
+      "tags": [
+        "blood-strike",
+        "loadout",
+        "beginner"
+      ],
+      "thumbnail": "images/blood-strike-loadout-basics-for-new-operators.svg",
+      "publishedAt": "2026-11-28T14:00:00.000Z",
+      "text": "Blood Strike moves fast, and its loadout system quietly decides most fights before the first shot. You do not need to memorize spreadsheets - you need a setup that fits your style and a few principles for judging attachments. Here is a solid starting framework. Build around one job per weapon Pick a primary for range and a secondary for speed: an assault rifle or DMR for open sightlines, an SMG or shotgun for buildings and rotations. Hybrid builds sound flexible but usually lose to a weapon that does one job well. Attachments: fix the weakness, keep the strength Every attachment trades something. The rule that works at every skill level: correct the weapon's weakness that actually hurts you . Struggling with recoil? Add a stabilizer. Losing peek battles? A faster ADS grip. But do not stack six recoil attachments onto a gun whose problem is mobility. Recoil control beats attachments Spend one lobby session deliberately pulling down against the pattern of your favorite rifle. A player who knows a gun's spray needs fewer attachments than one who does not - and saves slots for mobility or handling instead. Audio and positioning Footsteps decide more fights than optics. Play with headphones, keep your volume consistent, and move with cover between you and open ground. Flanking an enemy who is locked on your teammate's gunfire is the cheapest kill in the game. Rotate early, fight on your terms Most losses come from arriving at the safe zone late and being forced into bad cover. Watch the timer, rotate one step earlier than feels necessary, and set up where the zone edge protects your back. Review one death per match After each defeat, ask one question: did I lose this because of aim, positioning or loadout? Fix that single thing next match. It is the fastest improvement loop in any battle royale. Loadouts are personal - use this framework to find yours, then check the site's News section for balance updates that may shift the meta."
+    },
+    {
+      "id": "beginners-guide-to-redstone-circuits",
+      "title": "A Beginner's Guide to Redstone Circuits",
+      "excerpt": "Redstone looks like circuit engineering but starts with three simple components. Learn power, transmission and logic - then build your first automatic door.",
+      "category": "minecraft",
+      "categoryName": "Minecraft",
+      "tags": [
+        "minecraft",
+        "redstone",
+        "guide"
+      ],
+      "thumbnail": "images/beginners-guide-to-redstone-circuits.svg",
+      "publishedAt": "2026-11-24T09:30:00.000Z",
+      "text": "Redstone is Minecraft's wiring system, and it frightens new players far more than it should. Almost every useful contraption is built from the same three ideas: power, transmission and logic. This guide walks through them in order and ends with a door you can actually build tonight. Power: where redstone energy starts Every circuit needs a source. Levers, buttons, pressure plates and daylight sensors all emit power. A redstone torch is the workhorse: it powers the block it sits on and anything adjacent, and it inverts signals - which makes it the backbone of simple logic gates. Transmission: dust, torches and repeaters Redstone dust carries a signal for 15 blocks before it fades. If you need distance, a repeater refreshes the signal to full strength and adds a small delay you can tune. Comparators read and compare signals - useful later, skippable on day one. Logic: three gates cover 90% of builds NOT gate - a redstone torch on the side of a block inverts the input. OR gate - two dust lines merged into one; either input powers the output. AND gate - two torches feeding one line; output is on only when both inputs are off (inverted, then inverted back). Project: a lamp that turns on at night Place a daylight sensor, run dust from it to a block with a redstone torch on the side, and put a redstone lamp on top of the torch's block. During the day the sensor powers the block, the torch turns off and the lamp stays dark; at night the sensor powers down, the torch flips on and your lamp lights up. That inversion trick is the single most reused pattern in redstone. What to build next Automatic doors (sticky pistons + pressure plates), item sorters (hoppers + comparators) and hidden stairs all follow from these basics. When you are comfortable, the community wiki's redstone pages go far deeper than any single guide. Redstone rewards small projects. Build the lamp, then break it, then rebuild it from memory - that is the moment the concepts click."
+    },
+    {
+      "id": "gta-6-the-confirmed-facts-so-far",
+      "title": "GTA 6: The Confirmed Facts So Far",
+      "excerpt": "Separate what Rockstar has actually confirmed about Grand Theft Auto VI from the rumor mill - and where to check for official updates.",
+      "category": "gta-6",
+      "categoryName": "GTA 6",
+      "tags": [
+        "gta-6",
+        "rockstar",
+        "guide"
+      ],
+      "thumbnail": "images/gta-6-the-confirmed-facts-so-far.svg",
+      "publishedAt": "2026-11-20T12:00:00.000Z",
+      "text": "Few games attract as much speculation as Grand Theft Auto VI. Between forum leaks and clickbait thumbnails, it helps to keep a clean list of what Rockstar Games has actually said. Here are the confirmed basics, as of the time this post was written - always treat anything else as rumor until Rockstar states it. What is officially confirmed The game exists and is in development. Rockstar publicly acknowledged the project in February 2022, earlier than it planned, after a development leak. First trailer. Trailer One premiered in December 2023 and set the tone: neon-soaked nights, crowded beaches, and a Florida-inspired atmosphere. Setting. The fictional state of Leonida, home to Vice City - the series' take on Miami - plus surrounding areas that look to include swampland and smaller towns beyond the city itself. Protagonists. Jason and Lucia, a couple whose story anchors the campaign. The trailers frame them as partners in crime in the Bonny-and-Clyde sense. Second trailer. Trailer Two arrived in May 2025, showing more of the cast, the city and in-engine presentation of daily life in Leonida. What you should treat as speculation Release dates seen in stores or on aggregator sites before Rockstar announces a final date, character rosters beyond what trailers show, map dimensions, pricing, editions and platform parity details - all of that is unconfirmed until it comes from Rockstar or the publisher directly. Where to check official updates The Rockstar Newswire and the official GTA VI pages are the only two sources that matter for announcements. Everything else - including this site - is commentary. If a headline only cites \"sources close to\", file it under entertainment. Preparing sensibly If you plan to play on launch, the practical preparation is boring but effective: make sure your platform storage is clear, your library is in order, and your expectations are grounded. No pre-order is required to enjoy a single-player Rockstar story at your own pace. We will keep this page updated as Rockstar shares more. Until then, enjoy the trailers and ignore the noise."
+    },
+    {
+      "id": "how-to-install-minecraft-mods-safely",
+      "title": "How to Install Minecraft Mods Safely",
+      "excerpt": "A step-by-step walkthrough for installing Minecraft mods with Fabric or Forge - including the backup habit that saves your worlds.",
+      "category": "tutorials",
+      "categoryName": "Tutorials",
+      "tags": [
+        "minecraft",
+        "mods",
+        "tutorial"
+      ],
+      "thumbnail": "images/how-to-install-minecraft-mods-safely.svg",
+      "publishedAt": "2026-11-14T08:45:00.000Z",
+      "text": "Mods are the best reason to play Minecraft on PC. They are also the place where one careless download can cost you an evening - or worse, your worlds. This guide installs a mod the safe way, step by step, using Fabric or Forge and the two reputable download sources. Step 0: back up your worlds Before touching anything, copy your .minecraft/saves folder somewhere safe. Mods occasionally corrupt worlds, and this one folder copy is the difference between annoyance and tragedy. Step 1: match versions exactly Every mod is built for a specific Minecraft version and loader. Note both: for example \"1.21.1, Fabric\". A mod for the wrong version will not load, and one for the wrong loader can crash the game. Step 2: install the loader Download the Fabric installer or the Forge installer from their official sites, run it, and select your target Minecraft version. Both create a new profile in the vanilla launcher - your unmodded game stays untouched. Step 3: download mods from official sources only Use CurseForge or Modrinth . Both scan uploads and show the exact versions a file supports. Avoid random \"free mods\" sites and links in comments or Discord DMs - that is where malware actually lives. Also install the loader's required library when a mod lists one. Step 4: drop files into the mods folder Put the downloaded .jar files into .minecraft/mods (create the folder if it does not exist). Launch the game with the modded profile. If it crashes, read the crash log's first \"Caused by\" line - it almost always names the guilty mod. Step 5: add mods gradually Install five or fewer at a time and launch between batches. When something breaks, you know which batch caused it. Performance mods like Sodium (Fabric) are a good first install and rarely conflict. Update discipline When Minecraft updates, wait for your loader and key mods to catch up before migrating. Keeping a separate, frozen install for older modpacks is a completely legitimate strategy. That is the whole process: back up, match versions, official sources, gradual installs. Once you are comfortable, browse the site's Mods category for recommendations worth trying first."
+    },
+    {
+      "id": "five-mods-that-refresh-your-minecraft-world",
+      "title": "Five Mods That Make Minecraft Feel New Again",
+      "excerpt": "Returning to Minecraft after a break? These five well-established mods - from performance boosters to full automation - make the game feel fresh without changing its soul.",
+      "category": "mods",
+      "categoryName": "Mods",
+      "tags": [
+        "minecraft",
+        "mods",
+        "showcase"
+      ],
+      "thumbnail": "images/five-mods-that-refresh-your-minecraft-world.svg",
+      "publishedAt": "2026-11-08T16:20:00.000Z",
+      "text": "Every player hits the Minecraft wall: the world feels samey, the FPS dips, the motivation dips with it. The right mods fix that without turning the game into something else. These five are long-established, widely used and beginner-friendly - a safe first kit for a modded restart. 1. Sodium (performance) A rendering optimization mod for Fabric that dramatically improves frame rates without changing how the game looks. If you only install one mod, make it this one. Pair it with Lithium for simulation speed. 2. Iris (shaders) Iris runs shader packs on Fabric with minimal performance overhead and stays compatible with Sodium. Adding a modest shader pack transforms sunsets, water and shadows - the cheapest visual upgrade in modded Minecraft. 3. JourneyMap (navigation) A live minimap and full-screen map with waypoints. It solves the classic \"where is my base\" problem and quietly makes exploration twice as pleasant. Available on both CurseForge and Modrinth. 4. Just Enough Items / EMI (recipes) A recipe viewer: see every crafting recipe and how items connect. It removes the constant tab-switching to wikis and makes modded progression systems understandable at a glance. 5. Create (automation) A mechanical engineering mod built around rotating shafts, gears and contraptions. It turns factories into machines you design, not menus you click. Its tutorials are excellent, and building your first kinetic line is genuinely satisfying. Installation reminder All of these install the safe way described in our mod installation guide : match versions, use CurseForge or Modrinth, back up first, add a few at a time. Start with performance, add navigation, then let Create eat your weekend. That is a healthy modded arc."
+    },
+    {
+      "id": "how-to-follow-gaming-news-without-the-noise",
+      "title": "How to Follow Gaming News Without the Noise",
+      "excerpt": "Leaks, thumbnails, outrage cycles: gaming news is louder than ever. Here is a practical filter for getting accurate information with less stress.",
+      "category": "news",
+      "categoryName": "Gaming News",
+      "tags": [
+        "news",
+        "industry",
+        "opinion"
+      ],
+      "thumbnail": "images/how-to-follow-gaming-news-without-the-noise.svg",
+      "publishedAt": "2026-11-03T11:15:00.000Z",
+      "text": "Gaming news in 2026 arrives as a firehose: leaks, rumor threads, outrage clips and thirty-second \"everything you know is wrong\" videos. Staying informed without drowning is a skill, and like most skills it comes down to a few habits. Here is the filter this site's editors use. Anchor on primary sources For any announcement, the primary source is the developer or publisher's own channel: official blogs, Newswire posts, trailers on the studio's verified channel, patch notes on the game's site. If a story cannot be traced back to one, it is commentary at best. Grade the headline before you click Words like \"reportedly\", \"rumored\", \"sources say\" and \"might\" are not villains - honest journalism uses them. The trick is calibration: a \"reportedly\" story is a hypothesis until the primary source speaks. Treat your excitement accordingly and you will never be burned. Separate news from opinion - and enjoy both Analysis and hot takes are the fun part of gaming culture, but they are not information. A good rule: form your own first take after reading the patch notes, then go see what the commentators said. Order matters more than abstinence. Use a slow medium weekly RSS readers and newsletters are back, and for good reason: they present headlines without an algorithm amplifying anger. Twenty minutes a week with a feed of official sources plus two trusted outlets beats three hours of doom-scrolling a feed. For releases you care about: watch, then wait For a major release, watch the official channels directly and let the noise pass. Pre-order pressure, day-one discourse and \"review bombing or game of the year\" takes all settle within two weeks - and by then you can form a view from actual gameplay, yours or trusted reviews. Support the sites that show their work Outlets that link sources, date their claims and issue corrections deserve your traffic. Sites that only repackage Reddit threads with aggressive thumbnails do not. Your clicks train the whole ecosystem. Follow loudly, verify quietly - and when something big actually happens, you will find it covered properly here in the News category."
+    }
+  ]
+}

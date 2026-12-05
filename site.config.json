@@ -1,0 +1,4 @@
+{
+  "siteUrl": "https://your-username.github.io/GamerWorld",
+  "_comment": "Optional. Workflows derive the site URL from GITHUB_REPOSITORY_OWNER automatically; set siteUrl here only if your site lives on a different URL."
+}

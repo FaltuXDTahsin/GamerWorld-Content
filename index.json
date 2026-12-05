@@ -1,0 +1,132 @@
+{
+  "version": 2,
+  "generatedAt": "2026-12-05T05:04:44.601Z",
+  "posts": [
+    {
+      "id": "10-minecraft-survival-tips-for-new-players",
+      "title": "10 Minecraft Survival Tips for New Players",
+      "excerpt": "Starting your first Minecraft world? These ten habits will keep you alive past the first night and set up your early game properly.",
+      "category": "minecraft",
+      "categoryName": "Minecraft",
+      "tags": [
+        "minecraft",
+        "survival",
+        "beginner"
+      ],
+      "thumbnail": "images/10-minecraft-survival-tips-for-new-players.svg",
+      "author": "GamerWorld Team",
+      "publishedAt": "2026-12-01T10:00:00.000Z",
+      "updatedAt": "2026-12-01T10:00:00.000Z",
+      "status": "published",
+      "featured": true
+    },
+    {
+      "id": "blood-strike-loadout-basics-for-new-operators",
+      "title": "Blood Strike: Loadout Basics for New Operators",
+      "excerpt": "Winning more fights in Blood Strike is less about raw aim and more about a loadout that matches how you actually play. Start with these fundamentals.",
+      "category": "blood-strike",
+      "categoryName": "Blood Strike",
+      "tags": [
+        "blood-strike",
+        "loadout",
+        "beginner"
+      ],
+      "thumbnail": "images/blood-strike-loadout-basics-for-new-operators.svg",
+      "author": "GamerWorld Team",
+      "publishedAt": "2026-11-28T14:00:00.000Z",
+      "updatedAt": "2026-11-28T14:00:00.000Z",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "beginners-guide-to-redstone-circuits",
+      "title": "A Beginner's Guide to Redstone Circuits",
+      "excerpt": "Redstone looks like circuit engineering but starts with three simple components. Learn power, transmission and logic - then build your first automatic door.",
+      "category": "minecraft",
+      "categoryName": "Minecraft",
+      "tags": [
+        "minecraft",
+        "redstone",
+        "guide"
+      ],
+      "thumbnail": "images/beginners-guide-to-redstone-circuits.svg",
+      "author": "GamerWorld Team",
+      "publishedAt": "2026-11-24T09:30:00.000Z",
+      "updatedAt": "2026-11-24T09:30:00.000Z",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "gta-6-the-confirmed-facts-so-far",
+      "title": "GTA 6: The Confirmed Facts So Far",
+      "excerpt": "Separate what Rockstar has actually confirmed about Grand Theft Auto VI from the rumor mill - and where to check for official updates.",
+      "category": "gta-6",
+      "categoryName": "GTA 6",
+      "tags": [
+        "gta-6",
+        "rockstar",
+        "guide"
+      ],
+      "thumbnail": "images/gta-6-the-confirmed-facts-so-far.svg",
+      "author": "GamerWorld Team",
+      "publishedAt": "2026-11-20T12:00:00.000Z",
+      "updatedAt": "2026-11-20T12:00:00.000Z",
+      "status": "published",
+      "featured": true
+    },
+    {
+      "id": "how-to-install-minecraft-mods-safely",
+      "title": "How to Install Minecraft Mods Safely",
+      "excerpt": "A step-by-step walkthrough for installing Minecraft mods with Fabric or Forge - including the backup habit that saves your worlds.",
+      "category": "tutorials",
+      "categoryName": "Tutorials",
+      "tags": [
+        "minecraft",
+        "mods",
+        "tutorial"
+      ],
+      "thumbnail": "images/how-to-install-minecraft-mods-safely.svg",
+      "author": "GamerWorld Team",
+      "publishedAt": "2026-11-14T08:45:00.000Z",
+      "updatedAt": "2026-11-14T08:45:00.000Z",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "five-mods-that-refresh-your-minecraft-world",
+      "title": "Five Mods That Make Minecraft Feel New Again",
+      "excerpt": "Returning to Minecraft after a break? These five well-established mods - from performance boosters to full automation - make the game feel fresh without changing its soul.",
+      "category": "mods",
+      "categoryName": "Mods",
+      "tags": [
+        "minecraft",
+        "mods",
+        "showcase"
+      ],
+      "thumbnail": "images/five-mods-that-refresh-your-minecraft-world.svg",
+      "author": "GamerWorld Team",
+      "publishedAt": "2026-11-08T16:20:00.000Z",
+      "updatedAt": "2026-11-08T16:20:00.000Z",
+      "status": "published",
+      "featured": false
+    },
+    {
+      "id": "how-to-follow-gaming-news-without-the-noise",
+      "title": "How to Follow Gaming News Without the Noise",
+      "excerpt": "Leaks, thumbnails, outrage cycles: gaming news is louder than ever. Here is a practical filter for getting accurate information with less stress.",
+      "category": "news",
+      "categoryName": "Gaming News",
+      "tags": [
+        "news",
+        "industry",
+        "opinion"
+      ],
+      "thumbnail": "images/how-to-follow-gaming-news-without-the-noise.svg",
+      "author": "GamerWorld Team",
+      "publishedAt": "2026-11-03T11:15:00.000Z",
+      "updatedAt": "2026-11-03T11:15:00.000Z",
+      "status": "published",
+      "featured": false
+    }
+  ]
+}

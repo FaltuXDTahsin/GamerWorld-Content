@@ -1,0 +1,34 @@
+{
+  "categories": [
+    {
+      "slug": "minecraft",
+      "name": "Minecraft",
+      "description": "Builds, mods, redstone, survival tips and more."
+    },
+    {
+      "slug": "blood-strike",
+      "name": "Blood Strike",
+      "description": "Loadouts, maps, updates and strategy."
+    },
+    {
+      "slug": "gta-6",
+      "name": "GTA 6",
+      "description": "Official news, trailers, guides and discussion."
+    },
+    {
+      "slug": "news",
+      "name": "Gaming News",
+      "description": "Gaming industry news, releases and announcements."
+    },
+    {
+      "slug": "tutorials",
+      "name": "Tutorials",
+      "description": "How-tos, guides and walkthroughs."
+    },
+    {
+      "slug": "mods",
+      "name": "Mods",
+      "description": "Mod reviews, installation guides and showcases."
+    }
+  ]
+}
